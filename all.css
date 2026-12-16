@@ -1,0 +1,1832 @@
+/*------------------- For index page ---------------------*/
+/*--------- General Reset ----------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+
+/*-----------------------------------------Login.php----------------------------*/
+/*-----------------------------------------Login Styles----------------------------*/
+/* Reset default styles */
+*:before,
+*:after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Video background */
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Ensures video covers the full screen */
+    position: absolute;
+}
+
+
+/* Login form */
+.loginform {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* Input fields */
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    margin-bottom: 15px;
+}
+
+.input-container i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #e5e5e5;
+}
+
+input {
+    width: 100%;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: black;
+    padding-left: 10px;
+    padding-right: 40px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Button */
+.login {
+    margin-top: 30px;
+    width: 50%;
+    background-color: #ffffff;
+    color: #080710;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login:hover {
+    background-color: #f2f2f2;
+}
+
+/* Form footer */
+.form-footer {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 15px;
+    color: white;
+}
+
+.form-footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+/*-------- Footer -----------*/
+/* Footer Styles */
+footer {
+    margin-top: 20px;
+    background-color: #343a40; /* Dark gray background for footer */
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+    color: #f8f9fa; /* Light gray text for readability */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo h3 {
+    color: #007bff; /* Blue logo color */
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    padding-right: 30px;
+}
+
+.footer-links, .footer-social, .footer-subscription {
+    flex: 1;
+}
+
+.footer-links ul, .footer-social ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li, .footer-social li {
+    margin-bottom: 10px;
+}
+
+.footer-links a, .footer-social a {
+    text-decoration: none;
+    color: #f8f9fa; /* Light gray links */
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover, .footer-social a:hover {
+    color: #007bff; /* Blue color on hover */
+}
+
+.footer-subscription form {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.footer-input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.footer-button {
+    padding: 10px 15px;
+    background-color: #007bff; /* Blue button */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.footer-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.footer-bottom {
+    background-color: #222; /* Slightly darker background for the footer bottom */
+    color: #f8f9fa; /* Light gray text */
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 60px;
+    margin-bottom: -40px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-links, .footer-social, .footer-subscription {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .footer-input {
+        width: 100%;
+    }
+}
+
+/* Hide the hamburger icon on larger screens */
+.header .hamburger {
+    display: none;
+}
+
+/*------Responsive Navigation: Hide the menu on small screens and show a hamburger menu---------*/
+@media screen and (max-width: 768px) {
+    .header .topnav {
+        display: none;
+    }
+
+    .header .hamburger {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    .header .topnav.active {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .header .topnav a {
+        display: block;
+        margin: 10px 0;
+        padding: 10px;
+        background-color: #495057; /* Slightly lighter dark gray */
+        color: #f8f9fa; /* Light gray links */
+    }
+
+    .header .topnav a:hover {
+        background-color: #007BFF; /* Blue hover effect */
+        color: #ffffff; /* White text on hover */
+    }
+}
+
+/*------------------ For like buttons in index.php and posts.php ------------------*/
+/* Heart icon styling */
+.heart {
+    color: gray;
+    font-size: 22px;
+    transition: color 0.2s ease-in-out;
+}
+
+.heart.filled {
+    color: red;
+    /* Red heart when liked */
+    font-size: 22px;
+}
+
+
+/* Like Button */
+.like-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.like-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.like-btn span {
+    margin-right: 5px;
+}
+
+/* Optional: style the like button for a better look */
+.like-btn:hover {
+    transform: scale(1.1); /* Slight scale effect on hover */
+}
+
+/* Category.php and posts.php category */
+.categories-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.category-badge {
+    background-color: #66b3ff; /* Light blue for category badges */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    text-decoration: none;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.category-badge:hover {
+    background-color: #3399ff; /* Darker blue on hover */
+}
+
+/************************index.php Header**************************/
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #343a40; /* Dark background */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* Darker shadow for contrast */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+/* Topnav (Navigation) */
+.topnav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+/* Nav Links */
+.topnav a {
+    margin: 0 20px;
+    font-size: 16px;
+    color: #f8f9fa; /* Light gray text color for contrast */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.topnav a:hover {
+    color: #007BFF; /* Blue color for hover effect */
+    background-color: #495057; /* Slightly lighter gray background on hover */
+    border-radius: 4px;
+}
+
+/* Optional: Active link state for better UX */
+.topnav a.active {
+    color: #0056b3; /* Darker blue for active link */
+    font-weight: bold;
+}
+
+/* Profile Image */
+.nav-profile-image {
+    width: 30px; /* Adjust size as needed */
+    height: 30px;
+    border-radius: 50%; /* Circular profile image */
+    object-fit: cover; /* Ensures the image fits well */
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+/* Logo */
+.logo a {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f8f9fa; /* Light text color for the logo */
+    text-decoration: none;
+}
+
+/* Dropdown Container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-left: auto;
+    /* Push the dropdown to the right */
+}
+
+/* Dropdown Button */
+.dropbtn {
+    background-color: #007BFF; /* Blue button background */
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: bold;
+}
+
+/* User Icon */
+.user-icon {
+    margin-right: 8px;
+    /* Space between icon and text */
+}
+
+/* Hover effect on button */
+.dropbtn:hover {
+    background-color: #0056b3; /* Darker blue for hover */
+    transform: translateY(-2px);
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    /* Keep it hidden by default */
+    position: absolute;
+    background-color: #343a40; /* Dark background for the dropdown */
+    min-width: 200px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    z-index: 1;
+    margin-top: 10px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    right: 0;
+    left: auto;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: #f8f9fa; /* Light text color for links */
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    border-bottom: 1px solid #495057; /* Darker border for each link */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Remove bottom border on last item */
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+/* Hover effect for links */
+.dropdown-content a:hover {
+    background-color: #495057; /* Slightly lighter dark background for hover */
+    color: #007BFF; /* Blue text on hover */
+}
+
+/* Show the dropdown menu when hovering */
+.dropdown:hover .dropdown-content {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    z-index: 20;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #0056b3; /* Dark blue button on hover */
+}
+
+/* Show the dropdown content when the 'show' class is added */
+.dropdown-content.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* index.php today news */
+
+/* Breaking news and editor selected tags */
+.image-container {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.tag {
+    position: absolute;
+    top: 0;
+    background-color: rgba(255, 0, 0, 0.8); /* Breaking News (Red) */
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    z-index: 2;
+}
+
+.tag.breaking-news {
+    top: 0;
+    left: 10px;
+    width: 60px;
+}
+
+.tag.editor-selected {
+    background-color: rgba(0, 123, 255, 0.8); /* Editor's Selected (Blue) */
+    top: 0;
+    float: right;
+    right: 10px;
+    width: 60px;
+}
+
+/* Breaking News and Editor Selected News tags in posts.php */
+.post-tags {
+    margin-top: 20px;
+}
+
+.ptags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tag1 {
+    background-color: #f1f1f1;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.tag1:hover {
+    background-color: #ff6347; /* Tomato color */
+    color: #fff;
+}
+
+.breaking-news {
+    background-color: rgba(255, 0, 0, 0.8); /* Breaking News tag */
+    color: white;
+}
+
+.editor-selected {
+    background-color: rgba(0, 123, 255, 0.8); /* Editor's Selected tag */
+    color: white;
+}
+
+/* Container for Both Sections */
+.BandE {
+    display: flex;
+    justify-content: space-between; /* Ensures the sections are side by side */
+    gap: 20px; /* Adds space between the two sections */
+}
+
+/* Breaking News and Editor's Selected Sections */
+.breakingnews, .editors-choice {
+    width: 48%; /* Each section takes up 48% of the available width */
+}
+
+/* Breaking News and Editor's Selected Containers */
+.breaking-container, .editor-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns for top row */
+    gap: 15px; /* Adds space between the news items */
+    width: 100%; /* Ensure it takes up full width of the section */
+}
+
+/* Breaking News and Editor's Selected News Items */
+.breaking-news-item, .editor-news-item {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.breaking-news-item:hover, .editor-news-item:hover {
+    transform: scale(1.05);
+}
+
+.breaking-news-item img, .editor-news-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.breaking-news-item h3, .editor-news-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.breaking-news-item h3 a, .editor-news-item h3 a {
+    color: #333;
+    text-decoration: none;
+}
+
+.breaking-news-item h3 a:hover, .editor-news-item h3 a:hover {
+    color: #007bff; /* Hover color */
+}
+
+/* Mobile responsive design */
+@media screen and (max-width: 768px) {
+    .BandE {
+        flex-direction: column; /* Stack the sections vertically on smaller screens */
+    }
+
+    .breaking-container, .editor-container {
+        grid-template-columns: 1fr; /* Stack the news items vertically */
+    }
+
+    .breakingnews, .editors-choice {
+        width: 100%; /* Ensure each section takes full width on mobile */
+    }
+}
+
+/* Main Layout */
+.main-layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.column {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+/* Left Column (Categories) */
+.left-column {
+    width: 15%; /* Increased width for better visibility */
+    background: #f8f9fa;
+    padding: 15px; /* Added padding for spacing */
+}
+
+.categories {
+    list-style: none;
+    padding: 0;
+}
+
+.categories li {
+    padding: 12px 15px; /* Increased padding for better spacing */
+    border-bottom: 1px solid #ddd;
+}
+
+.categories li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.categories li a:hover {
+    color: #007bff; /* Blue hover effect */
+}
+
+/* Middle Column */
+.middle-column {
+    width: 55%; /* Retained 55% width */
+    padding: 15px; /* Added padding for better spacing */
+}
+
+/* Today's News */
+.today-news .news-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Increased gap for better spacing */
+    justify-content: space-between;
+}
+
+.news-item {
+    width: 48%; /* Two columns */
+    background: #ffffff;
+    padding: 18px 20px; /* Increased padding for better content spacing */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1); /* Slightly increased shadow for more depth */
+    transition: transform 0.3s ease-in-out; /* Smoother transition */
+    margin-bottom: 20px; /* Added margin for better separation */
+}
+
+.news-item:hover {
+    transform: scale(1.05); /* Slight zoom on hover for more engagement */
+}
+
+.news-item img {
+    width: 100%;
+    height: 200px;
+    display: block;
+    margin-bottom: 15px; /* Increased margin for more space below image */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 🏷️ Title Styling */
+.news-item h3 {
+    font-size: 20px; /* Slightly increased font size for better readability */
+    margin-bottom: 8px; /* Increased margin between title and text */
+}
+
+.news-item h3 a {
+    color: #333;
+    text-decoration: none;
+}
+
+.news-item h3 a:hover {
+    color: #007bff; /* Blue hover effect */
+}
+
+/* 📅 Date Styling */
+.news-item p small {
+    color: #666;
+}
+
+/* Highlighted Latest News */
+.news-item-1 {
+    width: 100%;
+    background: #f8f9fa;
+    padding: 25px 30px; /* Increased padding for better spacing */
+    border-radius: 8px;
+    margin-bottom: 30px; /* Added margin for separation from other content */
+}
+
+.news-item-1 img {
+    width: 720px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Right Column (Popular Articles) */
+.right-column {
+    width: 25%;
+    background: #f8f9fa;
+    padding: 15px; /* Added padding for better spacing */
+}
+
+.trending-container h4 {
+    margin-bottom: 15px; /* Increased margin for better separation */
+    font-size: 18px; /* Increased font size for heading */
+    font-weight: bold; /* Make the heading more prominent */
+    color: #333;
+}
+
+.trending-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.trending-container li {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    gap: 12px; /* Slightly increased gap for better spacing */
+    margin-bottom: 15px; /* Increased bottom margin for separation */
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.trending-container img {
+    width: 100%;
+    height: 180px; /* Adjust image height */
+    object-fit: cover;
+    border-radius: 8px; /* Rounded corners for the image */
+    margin-bottom: 12px; /* Added more space between the image and text */
+}
+
+.trending-container h3 {
+    font-size: 16px;
+    margin: 0;
+    color: #333;
+}
+
+.trending-container p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+    margin-bottom: 8px; /* Space between date and title */
+}
+
+.trending-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.trending-text a {
+    text-decoration: none;
+    color: #333;
+}
+
+.trending-text a:hover {
+    color: #007bff; /* Blue hover color for links */
+}
+
+/* 📱 Responsive Fixes */
+@media (max-width: 768px) {
+    .right-column {
+        width: 30%; /* Make it full-width on smaller screens */
+        padding: 10px; /* Less padding on smaller screens */
+    }
+
+    .trending-container h4 {
+        font-size: 16px; /* Decrease font size on small screens */
+        margin-bottom: 12px; /* Reduced margin for better fit */
+    }
+
+    .trending-container li {
+        flex-direction: column; /* Stack items vertically on small screens */
+        align-items: flex-start; /* Align items to the left */
+        margin-bottom: 12px; /* Reduced margin */
+    }
+
+    .trending-container img {
+        width: 100px; /* Smaller image size for mobile */
+        height: 100px;
+    }
+
+    .news-item {
+        width: 100%; /* Ensure full width for the news items */
+    }
+
+    .news-item img {
+        height: 150px; /* Adjust image size for mobile */
+    }
+}
+/*--------------------------------------Categories.php--------------------------------*/
+
+/* Post Style */
+.post {
+    margin-bottom: 30px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h3 a {
+    text-decoration: none;
+    color: black;
+    /* Black text on post titles */
+    font-size: 18px;
+    font-weight: bold;
+}
+
+h3 a:hover {
+    color: #007bff;
+    /* Change color on hover */
+}
+
+/* Responsive Post Layout */
+@media (max-width: 768px) {
+    .post {
+        display: block;
+        margin-bottom: 20px; /* Reduce bottom margin on smaller screens */
+    }
+}
+
+/* Search bar container */
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 100%;
+    width: 90%;
+    margin: 20px auto;
+    padding: 12px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Style for form labels */
+.search-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-right: 5px;
+}
+
+/* Modern input field styling */
+.search-form input[type="text"],
+.search-form input[type="date"] {
+    padding: 12px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    background: rgba(2, 93, 190, 0.57);
+    color: white;
+    /* Ensure text is white */
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Placeholder text color */
+.search-form input[type="text"]::placeholder,
+.search-form input[type="date"]::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+    /* Lighter white for placeholder */
+}
+
+/* Focus effect for inputs */
+.search-form input[type="text"]:focus,
+.search-form input[type="date"]:focus {
+    outline: none;
+    border: 1px solid #007BFF;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+    background: rgba(61, 71, 132, 0.5);
+    color: white;
+    /* Keep text white on focus */
+}
+
+/* Modern button styling */
+.search-form button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Button hover effect */
+.search-form button:hover {
+    background: linear-gradient(135deg, #0056b3, #003d7a);
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.4);
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-form input[type="text"],
+    .search-form input[type="date"],
+    .search-form button {
+        width: 100%;
+        /* Take full width */
+        min-width: unset;
+        /* Reset min-width */
+    }
+
+    /* Adjust padding and margin on smaller screens */
+    .post {
+        padding: 12px;
+    }
+
+    .search-form {
+        padding: 10px 15px;
+    }
+}
+/* Category Container */
+.category-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Increased gap for better spacing */
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+/* Category Item */
+.category-item {
+    display: block;
+    text-align: center;
+    width: 130px;
+    padding: 15px; /* Increased padding for better clickable area */
+    background: #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    color: black;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease;
+}
+
+.category-item:hover {
+    transform: scale(1.05); /* Hover effect for scaling */
+    background-color: #ccc; /* Slight color change on hover */
+}
+
+/* Active Category Item */
+.category-item.active {
+    background: rgb(56, 95, 136);
+    color: white;
+}
+
+/* Category Image */
+.category-item img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Category Badge */
+.category-badge {
+    display: inline-block;
+    background-color: rgb(55, 91, 128);
+    color: white;
+    padding: 5px 10px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .category-item {
+        width: 100%; /* Full width on smaller screens */
+        padding: 12px; /* Adjust padding on smaller screens */
+    }
+}
+/* Pagination container */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Pagination links */
+.pagination a {
+    margin: 0 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    color: #333;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Active page link */
+.pagination a.active {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Hover effect for pagination links */
+.pagination a:hover {
+    background-color: #0056b3;
+    color: white;
+    transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+/* Disable link for first and last page */
+.pagination a.disabled {
+    pointer-events: none;
+    background-color: #ddd;
+    color: #aaa;
+}
+
+/* Style for "Previous" and "Next" buttons */
+.pagination a[rel="prev"],
+.pagination a[rel="next"] {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Add some spacing between Previous/Next and page numbers */
+.pagination a[rel="prev"],
+.pagination a[rel="next"] {
+    margin: 0 10px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    /* Adjust padding and font size for smaller screens */
+    .pagination a {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Category Image Container */
+.category-image-container {
+    position: relative;
+    margin-right: 15px;
+}
+
+.category-image-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* For posts (Ensure a consistent margin) */
+.categorypost {
+    display: flex;
+    align-items: center; /* Align image and text vertically */
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categorypost:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Post Details */
+.post-details {
+    flex: 1; /* Make sure the text section takes the remaining space */
+}
+
+.post-details h3 a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.post-details h3 a:hover {
+    color: #007bff;
+}
+
+.summary {
+    color: #555;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.published-date {
+    color: #888;
+    font-size: 12px;
+}
+
+
+#posts {
+    margin-left: 20px;
+}
+
+/*-----------------------------------------------------------------------------------*/
+
+/*--------------------------------------- Posts.php -------------------------------------------*/
+
+/* Main Container */
+.container {
+    flex-wrap: wrap; /* Allows wrapping to the next row */
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Right Column - Main Content */
+.post {
+    flex: 2;
+    width: 100%;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.post img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* Post Title */
+.post h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Published Date */
+.post p small {
+    color: gray;
+}
+
+/* Save Button */
+.save-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 10px 0;
+    color: #555;
+}
+
+.save-btn.saved {
+    color: #ffcc00;
+}
+
+/* Individual Comment */
+.comment {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    padding: 12px;
+    width: 100%;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+    border-radius: 6px;
+}
+
+/* Profile Image */
+.comment-profile-image {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    display: block;
+}
+
+/* Comment Content */
+.comment-content {
+    flex: 1;
+    background: #f8f8f8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Username */
+.comment-username {
+    font-weight: bold;
+    color: #222;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+/* Comment Text */
+.comment-text {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+/* Comment Actions */
+.comment-actions {
+    margin-top: 6px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.delete-btn:hover {
+    background: #cc0000;
+}
+
+.delete-btn:focus {
+    outline: none;
+}
+
+/* Comments Section */
+.comments {
+    margin-top: 30px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.comments h4 {
+    margin-bottom: 10px;
+}
+
+.comment-list {
+    margin-top: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: vertical; /* Allow vertical resizing */
+}
+
+/* Button Styles */
+button {
+    background: blue;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+/* Related Categories News */
+.related-news-container {
+    display: flex;
+    flex-wrap: nowrap; /* Prevent wrapping to the next line */
+    overflow-x: auto; /* Enable horizontal scrolling */
+    gap: 15px;
+    padding-bottom: 10px; /* Add space for scrollbar */
+    scrollbar-width: thin; /* Firefox scrollbar */
+    justify-content: flex-start; /* Align items to the left */
+}
+
+/* Style the scrollbar for Webkit browsers (Chrome, Edge, Safari) */
+.related-news-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.related-news-container::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 5px;
+}
+
+/* Related News Item - Image on one side, text on the other */
+.related-news-item {
+    display: flex; /* Arrange image and text side by side */
+    flex-direction: row; /* Align image and text horizontally */
+    align-items: center; /* Vertically center the items */
+    justify-content: space-between; /* Space between image and text */
+    width: 500px; /* Fixed width for each box */
+    height: 300px; /* Adjusted height */
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    gap: 15px; /* Space between image and text */
+    flex-shrink: 0; /* Prevent items from shrinking */
+}
+
+/* Related News Image */
+.related-news-item img {
+    width: 200px; /* Fixed width for the image */
+    height: 200px; /* Fixed height for the image */
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+/* Related News Text */
+.related-news-text {
+    display: flex;
+    flex-direction: column; /* Stack title and date */
+    justify-content: flex-start; /* Align text to the top */
+    flex-grow: 1; /* Allow text to take remaining space */
+    gap: 5px; /* Space between title and date */
+}
+
+/* News Title */
+.related-news-item h4 {
+    font-size: 16px;
+    margin: 0;
+    text-align: left; /* Align title to the left */
+}
+
+.related-news-item h4 a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.related-news-item h4 a:hover {
+    color: #007bff;
+}
+
+/* News Date */
+.related-news-item p {
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+    text-align: left; /* Align date to the left */
+}
+
+/* Make the scrolling container responsive */
+@media (max-width: 768px) {
+    .related-news-item {
+        width: 250px; /* Reduce size on smaller screens */
+        height: 120px; /* Adjust height for smaller screens */
+    }
+
+    .related-news-container {
+        gap: 10px; /* Smaller gap for small screens */
+    }
+}
+
+
+/*--------------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------Profile.php ------------------------------------------------*/
+/* Style for input fields with bottom border */
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="password"] {
+    width: 250px; /* Full width */
+    padding: 10px; /* Padding for spacing */
+    margin-bottom: 15px; /* Space between fields */
+    border: none; /* Remove default border */
+    border-bottom: 2px solid #333; /* Add bottom border */
+    outline: none; /* Remove default focus outline */
+    font-size: 16px; /* Adjust text size */
+    background: transparent; /* Remove background */
+    transition: border-bottom 0.3s ease-in-out; /* Smooth transition */
+    visibility: visible !important;
+}
+
+/* Focus effect for input fields */
+.profile-form input[type="text"]:focus,
+.profile-form input[type="email"]:focus,
+.profile-form input[type="password"]:focus {
+    border-bottom: 2px solid #007bff; /* Highlight border on focus */
+}
+
+/* General Styling */
+.profile-body {
+    font-family: Arial, sans-serif;
+    background:whitesmoke;
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0 5%; /* Adjust padding to move content to the right */
+}
+
+/* Style for the password eye icon */
+#togglePassword {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #666;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Change eye icon color on hover */
+#togglePassword:hover {
+    color: #007bff;
+}
+
+.profile-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 850px;
+    height:450px;
+    display: flex;
+    align-items: center;
+    gap: 180px;
+    flex-wrap: nowrap; /* Ensure elements don't wrap */
+    justify-content:flex-start; 
+    position:relative;
+}
+/* Create a new container for the profile image and message */
+.profile-image-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Profile Image Section */
+.profile-image-container {
+    margin-top:-60px;
+    padding-left:60px;
+    position: relative; /* Allow absolute positioning inside */
+    width: 190px;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.profile-image {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    position: relative; /* Allows positioning of the button and the overlay */
+}
+.profile-image::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30%; /* Covering the bottom 30% */
+    background-color: rgba(0, 0, 0, 0.5); /* Change this to your desired color */
+    border-bottom-left-radius: 50%; /* Optional: to match the circle's curve */
+    border-bottom-right-radius: 50%; /* Optional: to match the circle's curve */
+}
+
+
+#cameraButtonBox {
+    position: absolute;
+    bottom: 5px;
+    right: 35px;
+    background: #fff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+#cameraButtonBox i {
+    color: #333;
+    font-size: 14px;
+}
+
+/* Reset Profile Button Container */
+.reset-profile-form {
+    position: absolute;
+    bottom: 10px; /* Align at the bottom of the profile image */
+    left: 65%;
+    transform: translateX(-50%); /* Center it horizontally */
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 61, 127, 0.1);
+    border-radius: 50%; /* Circular shape */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Align the button at the bottom */
+    z-index: 1; /* Ensure it’s above other elements like the overlay */
+    opacity: 0; /* Initially hidden */
+    transition: opacity 0.3s ease;
+}
+/* Show the button when hovering over the container */
+.reset-profile-form:hover {
+    opacity: 1; /* Make the trash button appear */
+    background-color:rgba(255, 61, 127, 0.1);
+}
+/* Reset Profile Button */
+.reset-profile-btn:hover {
+    background: rgba(255, 61, 127, 0.1);
+}
+
+/* Reset Profile Button */
+.reset-profile-btn {
+    background:rgba(255, 255, 255, 0.13);
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    width: 100px; /* Full width of the container */
+    height: 30px; /* 30% of the container height (100px) */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease;
+}
+
+/* Icon inside the Reset Button */
+.reset-profile-btn i {
+    font-size: 20px; /* Adjust icon size */
+}
+
+/* Form Section */
+.form-container {
+    flex-grow: 1; /* Make sure it takes the remaining space */
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px; /* Prevents it from being too wide */
+    align-items: flex-start; /* Align items to the left */
+    text-align: left; /* Align text inside input fields to the left */
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Password Toggle Icon */
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+/* Default Profile Logo */
+.default-logo {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Update Profile Button */
+.update-profile-btn {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    background: linear-gradient(90deg, #ff6a6a, #ff3d7f);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+    text-align: center;
+}
+
+.update-profile-btn:hover {
+    background: linear-gradient(90deg, #ff3d7f, #ff6a6a);
+}
+
+
+/* Ensure Logout button is positioned below Update Profile button */
+.logout-link {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    color: #ff3d7f;
+    border: 2px solid #ff3d7f;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 350px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.logout-link:hover {
+    background: #ff3d7f;
+    color: white;
+}
+
+/* Fix spacing for buttons */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Position "Go Back to Homepage" at the bottom-left */
+.back-home {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.back-home:hover {
+    color: #ff3d7f;
+}
+/* New message section under the profile image */
+.message-section {
+    width: 30%;
+    text-align: center;
+    position: absolute; /* Position inside .profile-container */
+    
+    top: 350px; /* Place it below the profile image container */
+    margin-left:25px;
+}
+
+/* Style for success and error messages */
+.message {
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+    
+
+}
+
+/* Style for success messages */
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Style for error messages */
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/*------------------------------------- saved.php ---------------------------------------*/
+.saved-container {
+    flex-wrap: wrap; /* Allows wrapping to the next row */
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.saved-posts {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.saved-post {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+}
+
+.saved-post:hover {
+    transform: scale(1.02);
+}
+
+.post-image {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.post-info {
+    flex: 1;
+}
+
+.post-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.post-info .date {
+    font-size: 14px;
+    color: gray;
+}
+
+/* Custom Bookmark Icon using SVG */
+.unsave-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    text-decoration: none;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.unsave-btn svg {
+    width: 24px;
+    height: 24px;
+    fill: #ff4500;
+    transition: fill 0.3s ease;
+}
+
+.unsave-btn:hover svg {
+    fill: red;
+}
+
